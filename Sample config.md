@@ -155,7 +155,7 @@ When the secrets section is enabled, "normal" config entries are ignored.
 ## [progress_notification]
 
 This section is responsible for the notification on printing progress updates. This entire section is optional.
-You can override these parameters with [runtime settings](interacting_with_klipper.md#Runtime lapse and notification setting)
+You can override these parameters with [runtime settings](interacting with klipper.md#Runtime lapse and notification setting)
 
 ```
 #[progress_notification]
@@ -195,7 +195,7 @@ You can override these parameters with [runtime settings](interacting_with_klipp
 ## [timelapse]
 
 This section is responsible for timelapse creation as well as file location for timelapse processing. This entire section is optional.
-You can override these parameters with [runtime settings](interacting_with_klipper.md#Runtime lapse and notification setting)
+You can override these parameters with [runtime settings](interacting with klipper.md#Runtime lapse and notification setting)
 
 ```
 [timelapse]
@@ -338,7 +338,7 @@ This section will get expanded later.
 #content: progress, height, filament_length, filament_weight, print_duration, eta, finish_time, m117_status, tgnotify_status, last_update_time
 #	This controls the content of the status message. You can choose to delete specific information not relevant to you.
 #	Most of those parameters are self-explanatory. m117_status leaves a line to display text from the M117 gcode.
-#	tgnotify_status is used to display custom information by sending the corresponding G-Code command, refer to interacting_with_klipper.md
+#	tgnotify_status is used to display custom information by sending the corresponding G-Code command, refer to interacting with klipper.md
 #	last_updated_time displays the time, when the status message content was last updated when using status_single_message.
 #	Allowed values: progress, height, filament_length, filament_weight, print_duration, eta, finish_time, m117_status, tgnotify_status, last_update_time
 #sensors: mcu, ..., ...
