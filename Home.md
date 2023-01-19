@@ -24,7 +24,7 @@
 ## Sample commands available
 
 This is a basic overview of different commands available "out of the box" after installation.
-To get an indepth overview over available functionality you can check out the [sample config](Sample_config.md) page.  
+To get an indepth overview over available functionality you can check out the [sample config](Sample-config.md) page.  
 To get a better understanding on how to do useful stuff with the bot, see the [page on klipper interaction](https://github.com/nlef/moonraker-telegram-bot/wiki/Interacting-with-klipper) and for ideas on usage check out the [macro](https://github.com/nlef/moonraker-telegram-bot/wiki/Ideas-for-macros) page.
 Commands can be entered directly in chat, suggested by telegram hightlightning or placed as buttons.
 
