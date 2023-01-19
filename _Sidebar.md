@@ -1,7 +1,7 @@
 1. [Overview](Home.md)
 2. [Installation](Installation.md)
-3. [Sample config](wiki/Sample_config)
-   - [Basic parameters](wiki/Sample_config#bot)
+3. [[Sample config|Sample_config]] 
+   - [[Basic Parameters|Sample_config#bot]]
    - [Camera settings](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#camera)
    - [Credentials/Secrets](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#secrets)
    - [Print notifications](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#progress_notification)
