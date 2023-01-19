@@ -6,7 +6,7 @@ up an initial config file.
 # Sample bot configuration
 
 ### Table of contents
-- [Basic parameters](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#bot)
+- [Basic parameters](Sample_config.md#bot)
 - [Camera settings](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#camera)
 - [Print notifications](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#progress_notification)
 - [Timelapsing](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#progress_notification)
