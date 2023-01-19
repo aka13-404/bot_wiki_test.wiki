@@ -1,13 +1,13 @@
-1. [Overview](Home.md)
-2. [Installation](Installation.md)
-3. [[Sample config|Sample_config]] 
-   - [[Basic Parameters|Sample_config#bot]]
-   - [Camera settings](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#camera)
-   - [Credentials/Secrets](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#secrets)
-   - [Print notifications](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#progress_notification)
-   - [Timelapsing](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#timelapse)
-   - [Telegram UI](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#telegram_ui)
-   - [Status message](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config#status_message_content)
+1. [[Overview|Home]]
+2. [[Installation|Installation]]
+3. [[Sample config|Sample config]] 
+   - [[Basic Parameters|Sample config#bot]]
+   - [[Camera settings|Sample config#camera]]
+   - [[Credentials/Secrets|Sample-config#secrets]]
+   - [[Print notifications|Sample-config#progress_notification]]
+   - [[Timelapse|Sample_config#timelapse]]
+   - [[Telegram UI|Sample_config#telegram_ui]] 
+   - [[Status message contents|Sample_config#status_message_content]]
 4. [Interacting with klipper](https://github.com/nlef/moonraker-telegram-bot/wiki/Interacting-with-klipper)
    - [G-Codes and Macros](https://github.com/nlef/moonraker-telegram-bot/wiki/Interacting-with-klipper#running-macros-from-the-chat-window)
    - [Custom timelapsing](https://github.com/nlef/moonraker-telegram-bot/wiki/Interacting-with-klipper#controlling-timelapse-parameters-via-gcode)
